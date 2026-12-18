@@ -1,0 +1,22 @@
+{
+  "baseOffset": -3,
+  "hour": 10,
+  "cities": [
+    {
+      "name": "Sao Paulo",
+      "offset": -3
+    },
+    {
+      "name": "New York",
+      "offset": -4
+    },
+    {
+      "name": "Lisbon",
+      "offset": 1
+    },
+    {
+      "name": "Tokyo",
+      "offset": 9
+    }
+  ]
+}
